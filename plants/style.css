@@ -1,0 +1,109 @@
+body {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  background-image: url('aa.jpg'); /* Arka plan resmini buraya ekleyin */
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+  background-color: rgba(34, 49, 34, 0.8); /* Şeffaf koyu yeşil arka plan */
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  width: 400px;
+}
+
+h1 {
+  color: white;
+  font-size: 40px;
+  margin-bottom: 20px;
+  
+}
+
+.drop-container {
+  border: 3px dashed white;
+  padding: 50px;
+  width: 150px;
+  height: 150px;
+  margin: 0 auto;
+  background-color: transparent;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+#file-input {
+  display: none; /* Gizli dosya seçici */
+}
+
+.title {
+  font-size: 16px;
+  color: white;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+#upload-btn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 20px;
+  cursor: pointer;
+  width: 250px;
+  text-align: center;
+}
+
+#upload-btn:hover {
+  background-color: white;
+  color: #4CAF50;
+}
+
+#image-container img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+#back-btn {
+  background-color: #4CAF50; 
+  color: white; 
+  padding: 10px 20px; 
+  text-decoration: none;
+  border-radius: 5px; 
+}
+
+#back-btn:hover {
+  background-color: white;
+  color:#4CAF50;
+}
+
+
+#plant-name {
+  color: white; 
+}
+
+#plant-info {
+  color: whitesmoke; 
+}
+
+#result-image {
+  width: 100%;
+  height: auto; 
+  max-width: 500px;
+  margin: 0 auto; 
+}
+
+

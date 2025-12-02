@@ -1,0 +1,146 @@
+{
+  "alfalfa":{
+    "info":"Yonca, yüksek verimli bir yem bitkisidir ve azot fiksasyonuyla toprağın verimliliğini artırır. Genellikle hayvan yemi olarak kullanılır ve organik tarımda önemli bir rol oynar. Çiçekleri, polinatörleri çekerek biyolojik çeşitliliği artırır." ,
+    "image":"https://rawmaraby.info/cdn/shop/files/robm1557_photo_of_Alfalfa_Medicago_sativa_plant_cabdbb0a-1c5d-4d59-86f2-595dbd684d23.png?v=1698344916"
+},
+
+  "allium":{ 
+    "info":"Allium türleri, soğan ve sarımsak gibi bitkileri içerir ve mutfakta yaygın olarak kullanılır. Bu bitkiler, kükürt bileşenleri açısından zengindir ve sağlık için faydalıdır. Ayrıca, süs bitkisi olarak da tercih edilir.",
+    "image":"https://ideacdn.net/idea/kr/53/myassets/products/603/1.jpg?revision=1725977937"
+},
+  "borage":{ 
+    "info":"Hodan Otu, yıldız şeklindeki mavi çiçekleri ve salatalık tadında yapraklarıyla tanınır. Salatalarda, çaylarda ve süslemelerde kullanılabilir. Ayrıca, şifalı özellikleriyle bilinir ve polinatörleri çeker.",
+    "image": "https://shop.giy.ie/cdn/shop/products/borage-flower_grande.jpg?v=1516789661"
+},
+  "burdock":{
+    "info": "Dul Avrat Otu, geleneksel tıpta ve mutfakta kullanılan, derin kökleri olan bir iki yıllık bitkidir. Vücudu arındırıcı özellikleri olduğu düşünülür ve genellikle bitki çaylarında kullanılır. ",
+    "image":"https://cdn.shopify.com/s/files/1/0506/7037/0997/articles/HerbalLibrary_Hero_burdock_1400x1400_c1df07b6-29a7-4105-976f-777b44454bd6.jpg?v=1699393481"
+  },
+  "calendula":{ 
+    "info":"Aynı Sefa (aynı zamanda marigold olarak da bilinir), anti-inflamatuar ve yara iyileştirici özelliklere sahip bir çiçekli bitkidir. Yaprakları yenilebilir ve çaylarda, salatalarda, doğal boyalar olarak kullanılır. Kozmetik ve cilt bakım ürünlerinde popülerdir.",
+    "image":"https://cdn11.bigcommerce.com/s-er6we2l3gw/images/stencil/1280x1280/products/28766/150559/700017_1__06396.1628509588.jpg?c=1"
+},
+  "cattail":{
+    "info": "Hasır Otu, sulak alanlarda yaygın olarak bulunan, uzun, ince yapraklara sahip bir bitkidir. Bitki, su kenarlarında yetişir ve eski çağlardan itibaren geleneksel ilaçlar, gıda ve malzeme üretimi için kullanılmıştır.",
+    "image":"https://www.farmersalmanac.com/wp-content/uploads/2016/10/cattails-as123517338-945x630.jpeg"
+},
+  "chickweed":{ 
+    "info":"Kuş Otu, toprakta hızlıca yayılan ve yaprakları yemesi kolay bir bitkidir. Geleneksel olarak yara iyileştirici ve iltihap önleyici olarak kullanılır. Ayrıca salatalarda ve yemeklerde tüketilebilir.",
+    "image":"https://media.greg.app/cGxhbnQtZGItcGhvdG9zL2NvbW1vbl9jaGlja3dlZWQuanBn?auto=webp&width=1000&fit=cover&format=pjpg&height=1000&optimize=medium&precrop=1000:1000,smart"
+},
+  "chicory":{
+    "info":"Beyaz Hindiba, kahve alternatifleri ve salatalarda kullanılan, acı bir tat profiline sahip bir bitkidir. Ayrıca sindirim sistemi üzerinde olumlu etkileri olduğu düşünülür. Çiçekleri genellikle mavi renkli olur.",
+    "image":"https://cdn.britannica.com/43/140543-050-235B23F6/Flowers-stems-chicory.jpg"
+},
+  "chive_blossom":{
+    "info":"Sarımsak Çiçeği, soğan ailesine ait olan ve özellikle baharatlı yemeklerde kullanılan küçük mor çiçeklerdir. Çiçekleri yenilebilir ve salatalarda, çorbalarda veya garnitür olarak kullanılabilir.",
+    "image":"https://www.allrecipes.com/thmb/QI85D05pjkYANXYVprNjtl6dUKw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/101812198-Chive-Flowers-Photo-by-Meredith-resized-feature-d68e3790c1634f2299f3805b0c7b8d0d.jpg"
+  }, 
+  "coltsfoot":{ 
+    "info":"Öksürük Çiçeği, tıpta öksürük ve bronşit tedavisinde yaygın olarak kullanılan bir bitkidir. Yaprakları ve çiçekleri, geleneksel bitkisel ilaçlar için kullanılır. Çiçekleri sarı renkte olup, erken ilkbaharda açar.",
+    "image":"https://cdn.mos.cms.futurecdn.net/F6zDWNqsV6eYfLaw3iQwHJ.jpg"
+},
+  "common_mallow":{ 
+    "info":"Küçük Ebegümeci, yumuşak yaprakları ve mor çiçekleriyle tanınır. Geleneksel olarak sindirim sistemi sorunları için kullanılır ve şifalı bitki olarak yaygın bir şekilde kullanılır.",
+    "image":"https://upload.wikimedia.org/wikipedia/commons/0/09/Mallow_January_2008-1.jpg"
+},
+  "common_milkweed":{ 
+    "info":"Çayır Otu, büyük yaprakları ve mor çiçekleriyle bilinir. Bitki, özellikle kelebekleri çekme yeteneğiyle ünlüdür ve aynı zamanda tekstil ürünleri için lif kaynağı olarak kullanılır.",
+    "image":"https://www.gardenia.net/wp-content/uploads/2023/05/Asclepias-syriaca-780x520.webp"
+},
+  "common_vetch":{
+    "info":"Fiğ, toprakların azot içeriğini artıran ve hayvan yemi olarak kullanılan bir bitkidir. Çiçekleri mor veya beyaz renkte olabilir ve toprak sağlığı üzerinde olumlu etkiler sağlar.",
+    "image":"https://assets.americanmeadows.com/media/catalog/product/v/i/vicia-sativa-common-vetch-close-up_3.jpg?quality=85&fit=bounds&height=&width=3840&auto=webp&format=pjpg"
+  },
+  "common_yarrow":{
+    "info":"Civanperçemi, antienflamatuar özelliklere sahip olan ve yara iyileşmesinde kullanılan bir bitkidir. Çiçekleri beyaz veya sarı renkte olup, sıklıkla bitkisel tedavilerde kullanılır.",
+    "image":"https://www.onthewingphotography.com/wings/wp-content/uploads/2024/06/common-yarrow-in-bloom-mia-mcpherson-9886.jpg"
+},
+  "coneflower":{
+    "info":"Kirpi Otu, mor çiçekleriyle bilinen bir süs bitkisidir. Aynı zamanda bağışıklık sistemi üzerinde olumlu etkiler gösterdiği düşünülen şifalı özelliklere sahiptir.",
+    "image":"https://cdn.britannica.com/94/124194-050-12FB46A1/purple-coneflower.jpg"
+},
+  "cow_parsley":{
+    "info": "Yabani Frenk Maydonozu, ince yaprakları ve beyaz çiçekleriyle bilinir. Genellikle yol kenarlarında ve çayırlarda bulunur, ancak bazı türleri zehirli olabilir.",
+    "image":"https://www.gardenia.net/wp-content/uploads/2023/05/Anthriscus-sylvestris-cow-parsley.webp"
+  
+},
+   
+  "cowslip":{
+    "info": "Yabani Çuha, sarı çiçekleriyle tanınan ve geleneksel olarak sinir sistemi bozuklukları için kullanılan bir bitkidir. Çiçekleri hoş kokulu olup, arıcılıkla da ilişkili bir bitkidir.",
+    "image":"https://premierseedsdirect.com/wp-content/uploads/2021/12/Cowslip-1-1-scaled.jpg"
+  
+},
+  "crimson_clover":{ 
+    "info":"Kırmızı Üçgül, kırmızı çiçekleriyle bilinen bir yem bitkisidir. Toprak sağlığını iyileştirir ve hayvan yemi olarak kullanılır. Ayrıca bal arıları için değerli bir nektar kaynağıdır.",
+    "image":"https://garlicseed.ca/cdn/shop/products/CrimsonClover.jpg?v=1625073772"
+},
+  "crithmum_maritimum":{ 
+    "info":"Kaya Koruğu, deniz kenarlarında yetişen, tuzlu topraklarda yetişebilen bir bitkidir. Geleneksel olarak sindirim sorunlarına karşı kullanılır ve tuzlu lezzeti ile bilinir.",
+    "image":"https://www.west-crete.com/flowers/photos/crithmum_maritimum-1large.jpg"
+},
+  "daisy":{ 
+    "info":"Papatya, yaygın olarak bilinen, beyaz yaprakları ve sarı merkezleriyle dikkat çeker. Bahçelerde sıklıkla yetiştirilen ve halk tıbbında iltihap önleyici olarak kullanılan bir bitkidir.",
+    "image":"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Leucanthemum_vulgare_%27Filigran%27_Flower_2200px.jpg/800px-Leucanthemum_vulgare_%27Filigran%27_Flower_2200px.jpg"
+},
+  "dandelion":{
+    "info": "Karahindiba, sarı çiçekleri ve asidik özellikleriyle tanınan, genellikle çimenlerde yetişen bir bitkidir. Yüzlerce yıldır geleneksel şifalı bitki olarak kullanılır, özellikle karaciğer ve sindirim sorunlarına karşı.",
+    "image":"https://www.treehugger.com/thmb/6EIHjA27-EGuVa7JksAJBZBmg_o=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__mnn__images__2018__05__tankist276_shutterstock_31471963-1664ce92e1e7456fb70865e851836d25.jpg"
+},
+  "fennel":{ 
+    "info":"Rezene, tatlı anason kokusu ve tohumlarıyla tanınır. Hem mutfakta hem de şifalı bitki olarak kullanılır. Sindirim sorunları için faydalıdır ve çiçekleri sarı renkte olur.",
+    "image":"https://www.simplyrecipes.com/thmb/t0CahcoChhqDLB9elOkRdmJKsdM=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2011__12__fennel-gratin-fennel-777312500685411b8d7c618595e86587.jpg"
+},
+  "fireweed":{ 
+    "info":"Yangın Otu, kırmızımsı-pembe çiçekleriyle tanınan, orman yangınları sonrası hızla büyüyen bir bitkidir. Geleneksel olarak yara iyileştirici ve ağrı kesici özelliklere sahiptir.",
+    "image":"https://www.everwilde.com/media/0800/FEPIANG-A-Fireweed-Seeds.jpg"
+},
+  "gardenia":{ 
+    "info":"Gardenya, beyaz çiçekleri ve güçlü kokusuyla tanınır. Aynı zamanda bitkisel ilaçlarda kullanılır ve genellikle stres giderici ve sakinleştirici etkileri ile bilinir.",
+    "image":"https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Gardeniaflower.jpg/1200px-Gardeniaflower.jpg"
+},
+  "garlic_mustard":{
+    "info":"Sarımsak Otu, sarımsak kokusu olan bir yabani bitkidir ve çeşitli hastalıklar için geleneksel tedavi olarak kullanılır. Ayrıca, bazı ekosistemlerde invaziv bir türdür.",
+    "image":"https://nsinvasives.ca/wp-content/uploads/2022/03/Garlic-Mustard-featured.png" 
+  },
+  "geranium":{ 
+    "info":"Turna Gagası, renkli çiçekleri ve hoş kokusuyla bilinen bir bitkidir. Çeşitli türleri, süs bitkisi olarak yaygın olarak yetiştirilir ve bazıları da şifalı özelliklere sahiptir.",
+    "image":"https://www.ballfloraplant.com/Products/Details/bloomImage.aspx?phid=028901762051927"
+},
+  "ground_ivy":{ 
+    "info":"Yer Sarmaşığı, zemin üzerinde yayılan ve mor çiçekleri olan bir bitkidir. Geleneksel olarak öksürük ve solunum yolu enfeksiyonlarına karşı kullanılır.",
+    "image":"https://annemcintyre.com/wp-content/uploads/2023/01/Ground-Ivy.jpg"
+},
+  "harebell":{ 
+    "info":"Çan Çiçeği, mavi çiçekleriyle bilinen ve dağlık alanlarda yaygın olarak bulunan bir bitkidir. Çiçekleri zarif ve uzun sapları ile tanınır.",
+    "image":"https://cdn.pixabay.com/photo/2021/07/29/06/50/harebell-6506443_1280.jpg"
+},
+  "henbit":{ 
+    "info":"Büyük Ballıbaba, mor çiçekleri olan ve genellikle bahar aylarında ortaya çıkan, besleyici ve şifalı özelliklere sahip bir bitkidir.",
+    "image":"https://www.maltawildplants.com/LABT/Pics/LAMAM/LAMAM-Lamium_amplexicaule_t.jpg"
+},
+  "knapweed":{ 
+    "info":"Serçebaşı, mor çiçekleriyle tanınan ve genellikle çayırlarda yetişen bir bitkidir. Hayvanlar için zehirli olabilir, ancak bazı türleri polinatörleri çeker.",
+    "image":"https://upload.wikimedia.org/wikipedia/commons/2/2d/Centaurea_maculosa_Bozeman.jpg"
+},
+  "meadowsweet":{
+    "info": "Keçi Sakalı, beyaz çiçekleri ve hoş kokusuyla bilinir. Geleneksel olarak baş ağrılarını hafifletmek için kullanılır ve iltihap karşıtı özelliklere sahiptir.",
+    "image": "https://cdn.shopify.com/s/files/1/0506/7037/0997/articles/HerbalLibrary_Hero_Meadowsweet_1400x1400_8cebb2fd-566a-4db5-bafe-aadd9a2ee685.jpg?v=1667877334"
+},
+  "mullein": {
+    "info":"Sığırkuyruğu, büyük yaprakları ve sarı çiçekleriyle bilinen, geleneksel tıpta solunum yolu rahatsızlıkları için kullanılan bir bitkidir.",
+    "image":"https://www.gardenia.net/wp-content/uploads/2023/04/48089541_m.webp"
+},
+  "pickerelweed":{ 
+    "info":"Pickerel Otu, su kenarlarında yetişen, büyük yeşil yaprakları ve mor çiçekleriyle bilinen bir bitkidir. Ayrıca su arıtma sistemlerinde yer alabilir.",
+    "image":"https://www.gardenia.net/wp-content/uploads/2023/04/S77zXEvqf1wftWeXOd3CTy4QJMVntqyYdrxn67hs-780x520.webp"
+},
+  "ramsons":{ 
+    "info":"Yabani Sarımsak Otu, sarımsaklı bir kokuya sahip olan ve ormanlık alanlarda yetişen bir bitkidir. Çiçekleri beyaz renkte olup, geleneksel olarak sindirim sistemi sorunlarına karşı kullanılır.",
+    "image":"https://www.wildflowersofireland.net/image_uploads/flowers/ramsons-1.jpg"
+},
+  "red_clover": {
+    "info":"Kırmızı Yonca, kırmızı çiçekleriyle bilinen bir yem bitkisidir. Toprak sağlığını iyileştirir ve hayvan yemi olarak kullanılır. Ayrıca, menopoz semptomlarını hafifletme ve kalp sağlığını destekleme gibi sağlık yararları olduğu düşünülür.",
+    "image":"https://www.seedworldusa.com/cdn/shop/products/red_clover_600x.jpg?v=1632605113"
+}
+}
